@@ -226,5 +226,5 @@ For dataset access, licensing questions, corrections, or responsible-disclosure 
 
 **Dataset:** Controlled-access research release
 **Code:** Not publicly released yet
-**Paper:** Under submission
-**Version:** 1.0
+**Paper:** Conditionally Accepted 
+**Version:** 1.1
