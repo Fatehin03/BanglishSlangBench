@@ -204,11 +204,6 @@ Department of Computer Science and Engineering (CSE)
 Port City International University
 Chattogram, Bangladesh
 
-**Jahid Karim Fahim**
-Lecturer, Department of Computer Science and Engineering (CSE)
-Port City International University
-Chattogram, Bangladesh
-
 ---
 
 ## Contact
